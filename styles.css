@@ -1,0 +1,122 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html ,
+body{
+height: 100%;
+width: 100%;
+
+}
+
+html{
+
+background: black;
+color: white;
+}
+
+main , section{
+height: 100%;
+width: 100%;
+
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 40px;
+}
+
+.infos{
+    display: flex;
+    /* align-items: center; */
+    justify-content: space-between;
+}
+
+.info{
+    border: 2px solid gray;
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+.board{
+    border: 2px solid gray;
+    flex-grow: 1;
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fill ,minmax(50px,1fr));
+    grid-template-rows: repeat(auto-fill ,minmax(50px,1fr));
+
+    /* border-radius: 20px; */
+}
+.block{
+    border: 1px solid gray;
+}
+
+.fill{
+    background-color: white;
+}
+
+.food{
+    background-color: red;
+}
+
+.startmodel {
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top:0;
+    background-color: rgba(0, 0, 0, 0.407);
+backdrop-filter: blur(5px);
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 3rem;
+}
+
+button{
+    height: 5rem;
+    width: 18rem;
+    margin-top: 1rem;
+    transition: all 1s ease;
+    font-size: 1.5rem;
+    cursor: pointer;
+    border-radius: 10px;
+}
+button:hover{
+    transform: scale(1.1);
+}
+
+.endmodel{
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top:0;
+    background-color: rgba(0, 0, 0, 0.407);
+backdrop-filter: blur(5px);
+display: none;
+align-items: center;
+justify-content: center;
+font-size: 3rem;
+}
+
+/* 
+.endmodel{
+    display: none;
+} */
+
+/* .endmodel{
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top:0;
+    background-color: rgba(0, 0, 0, 0.407);
+backdrop-filter: blur(5px);
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 3rem;
+} */
